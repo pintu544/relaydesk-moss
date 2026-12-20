@@ -1,5 +1,7 @@
 # RelayDesk
 
+**Live demo:** https://relaydesk-moss.vercel.app
+
 RelayDesk is a long-horizon support and operations task ledger. Shift changes, customer silence, and process crashes often force the next person to repeat questions, redo decisions, and reconstruct work from scattered notes. RelayDesk keeps task steps, remembered facts, decisions, and runbook citations together so an interrupted task can be restored with its next action visible.
 
 **Track:** Long-Horizon Agents (Moss Inference Hackathon, Pune). This repository is a disclosed prep foundation dated 19 Dec 2026, before the 24 Dec PRD kickoff. It is not a hackathon submission.
